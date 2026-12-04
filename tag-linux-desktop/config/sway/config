@@ -163,7 +163,7 @@ bindsym {
   XF86TouchpadToggle  exec wayle dropdown toggle audio
 
   # F23 / square
-  --no-repeat F23 exec toggle-btop
+  --no-repeat XF86TouchpadOff exec toggle-btop
 
   # Reload the configuration file
   Alt+Shift+c reload
