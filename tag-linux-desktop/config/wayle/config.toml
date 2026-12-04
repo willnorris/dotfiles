@@ -110,6 +110,7 @@ icon-color = "fg-subtle"
 icon-color = "fg-default"
 label-show = false
 label-max-length = 20
+popup-monitor = "focused"
 
 [modules.systray]
 icon-scale = 1.4
@@ -118,6 +119,8 @@ blacklist = [
     "Slack_status_icon*",
     "Fleet Desktop",
     "Nextcloud",
+    "archtoys-color-picker",
+    "vicinae",
 ]
 
 [modules.volume]
