@@ -27,6 +27,9 @@ Host gideon.local
   HostName 10.0.1.4
   User willnorris
 
+Host samson
+  HostName samson.lan.willnorris.net
+
 Host inn
   HostName inn.lan.willnorris.net
   User root
