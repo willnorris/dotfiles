@@ -16,6 +16,9 @@
    "tray": {
       "enabled": false
    },
+   "updates": {
+      "show_notice": false
+   },
    "theme": {
       "dark": {
          "name": "libadwaita-light"
@@ -28,6 +31,9 @@
       },
       "compact_mode": {
          "enabled": true
+      },
+      "layer_shell": {
+         "enabled": false
       }
    },
    "providers": {
