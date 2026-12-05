@@ -57,7 +57,7 @@ C.autocmd("FileType",
 nmap("J", function() preserve("join") end, "Join lines")
 
 -- strip trailing whitespace
-nmap("_$", function() require("mini.trailspace").trim() end, "strip trailing whitespace")
+nmap("<Leader>$", function() require("mini.trailspace").trim() end, "strip trailing whitespace")
 
 local mod = require("util").mod
 -- timestamp insertion
