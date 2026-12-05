@@ -258,7 +258,7 @@ C.later(function()
   mk.setup()
 
   -- Press "jk" quickly to <esc>
-  mk.map_combo({ "i", "c", "x", "s" }, "jk", "<BS><BS><Esc>")
+  mk.map_combo({ "i", "c" }, "jk", "<BS><BS><Esc>")
 
   -- ctrl+j/k to navigate menus
   mk.map_multistep({ "i", "c" }, "<C-j>", { "pmenu_next" })
