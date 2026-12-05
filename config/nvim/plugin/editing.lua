@@ -245,10 +245,10 @@ C.later(function()
 
   vim.keymap.set({ "n", "x", "o" }, "]f", function()
     require("nvim-treesitter-textobjects.move").goto_next_start("@function.outer", "textobjects")
-  end, { desc = "Function backward" })
+  end, { desc = "Function forward" })
   vim.keymap.set({ "n", "x", "o" }, "[f", function()
     require("nvim-treesitter-textobjects.move").goto_previous_start("@function.outer", "textobjects")
-  end, { desc = "Function forward" })
+  end, { desc = "Function backward" })
 end)
 
 C.later(function()
