@@ -61,9 +61,9 @@ nmap("_$", function() require("mini.trailspace").trim() end, "strip trailing whi
 
 local mod = require("util").mod
 -- timestamp insertion
-vim.keymap.set("i", mod("i") .. "t", "<C-R>=system('timestamp -rfc3339')<CR>", { desc = "timestamp -rfc3339" })
-vim.keymap.set("i", mod("i") .. "z", "<C-R>=system('timestamp -rfc3339 -utc')<CR>", { desc = "timestamp -rfc3339 -utc" })
-vim.keymap.set("i", mod("i") .. "e", "<C-R>=system('timestamp -epoch')<CR>", { desc = "timestamp -epoch" })
+vim.keymap.set("i", mod("i") .. "t", "<C-R>=trim(system('timestamp -rfc3339'))<CR>", { desc = "timestamp -rfc3339" })
+vim.keymap.set("i", mod("i") .. "z", "<C-R>=trim(system('timestamp -rfc3339 -utc'))<CR>", { desc = "timestamp -rfc3339 -utc" })
+vim.keymap.set("i", mod("i") .. "e", "<C-R>=trim(system('timestamp -epoch'))<CR>", { desc = "timestamp -epoch" })
 
 -- replace selection with text from default register without changing the register
 vim.keymap.set("x", "po", [["_dP]], { desc = "Paste and keep default register" })
