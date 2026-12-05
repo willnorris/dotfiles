@@ -153,7 +153,7 @@ C.later(function()
       [mod("d")] = preview_keypress("<C-d>", "Scroll preview half page down"),
       [mod("u")] = preview_keypress("<C-u>", "Scroll preview half page up"),
       [mod("f")] = preview_keypress("<C-f>", "Scroll preview page down"),
-      [mod("b")] = preview_keypress("<C-f>", "Scroll preview page up"),
+      [mod("b")] = preview_keypress("<C-b>", "Scroll preview page up"),
     },
     preview = {
       type = "split",
