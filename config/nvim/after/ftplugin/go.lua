@@ -9,7 +9,9 @@ vim.opt_local.colorcolumn = "81"
 
 -- Add custom semantic tokens for:
 --   "return" keyword
+-- Buffer-local so each Go buffer gets exactly one handler (no stacking).
 vim.api.nvim_create_autocmd("LspTokenUpdate", {
+  buffer = 0,
   callback = function(args)
     local token = args.data.token
     if token.type == "keyword" then
