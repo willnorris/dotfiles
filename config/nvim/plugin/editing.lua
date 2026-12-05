@@ -22,6 +22,8 @@ C.later(function()
     default_format_opts = {
       -- Allow formatting from LSP server if no dedicated formatter is available
       lsp_format = "fallback",
+      -- With several formatters listed for a filetype, use the first one available
+      stop_after_first = true,
     },
     format_on_save = function(bufnr)
       local opts = { timeout_ms = 5000 }
