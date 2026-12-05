@@ -54,7 +54,7 @@ C.autocmd("BufEnter", "*", function()
 
 -- Folds
 vim.o.foldmethod = "expr"
-vim.o.foldexpr = "nvim_treesitter#foldexpr()"
+vim.o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 vim.o.foldlevel = 100           -- don't autofold anything
 vim.o.foldnestmax = 3           -- maximum nesting
 vim.opt.foldopen:append("jump") -- what movements open folds
