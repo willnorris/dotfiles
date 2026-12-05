@@ -245,12 +245,9 @@ C.later(function()
   snacks.toggle({
     name = "Auto Format (Buffer)",
     get = function()
-      local buf = vim.api.nvim_get_current_buf()
-      if buf ~= nil then
-        return vim.b[buf].autoformat
-      else
-        return vim.g.autoformat == nil or vim.g.autoformat
-      end
+      -- buffer value overrides the global; unset means follow the global (default on)
+      if vim.b.autoformat ~= nil then return vim.b.autoformat end
+      return vim.g.autoformat ~= false
     end,
     set = function(state)
       vim.b.autoformat = state
